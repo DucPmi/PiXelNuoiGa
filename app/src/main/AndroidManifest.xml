@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <application
         android:allowBackup="true"
         android:enableOnBackInvokedCallback="true"
@@ -8,7 +11,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.PixelTamagotchi">
+        android:theme="@style/Theme.LiquidGlassVNCalendar">
 
         <activity
             android:name=".MainActivity"
@@ -21,21 +24,35 @@
         </activity>
 
         <receiver
-            android:name=".widget.TamagotchiWidgetProvider"
+            android:name=".widget.LiquidGlassWidgetProvider"
             android:exported="true"
-            android:label="@string/widget_name">
+            android:label="@string/widget_full_name">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="com.pixelpet.tamagotchi.ACTION_FEED" />
-                <action android:name="com.pixelpet.tamagotchi.ACTION_CLEAN" />
-                <action android:name="com.pixelpet.tamagotchi.ACTION_PLAY" />
-                <action android:name="com.pixelpet.tamagotchi.ACTION_SLEEP" />
-                <action android:name="com.pixelpet.tamagotchi.ACTION_HEAL" />
-                <action android:name="com.pixelpet.tamagotchi.ACTION_TICK" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="com.liquidglass.vncalendar.ACTION_REFRESH_WIDGET" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"
-                android:resource="@xml/widget_tamagotchi_info" />
+                android:resource="@xml/widget_liquid_glass_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.LockScreenCompactWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_compact_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="com.liquidglass.vncalendar.ACTION_REFRESH_WIDGET" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_lock_compact_info" />
         </receiver>
     </application>
 </manifest>

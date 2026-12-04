@@ -1,5 +1,7 @@
 <resources>
-    <string name="app_name">Pixel Pet Farm</string>
-    <string name="widget_name">Nông Trại Thú Pixel (4x3)</string>
-    <string name="widget_desc">Widget 4x3 nuôi thú Tamagotchi kết hợp nông trại trồng cây và lò bánh kiểu Stardew Valley.</string>
+    <string name="app_name">Lịch Kính</string>
+    <string name="widget_full_name">Lịch Kính • Living Flow (Home &amp; Lock)</string>
+    <string name="widget_full_desc">Widget lịch Dương/Âm Việt Nam &amp; sự kiện theo phong cách ColorOS 17 Living Flow, hỗ trợ tự khớp hình nền và chỉnh độ trong suốt.</string>
+    <string name="widget_compact_name">Lịch Kính • Gọn (Lock &amp; AOD)</string>
+    <string name="widget_compact_desc">Widget gọn cho màn hình khóa với hiệu ứng Luminous Glass tùy chỉnh theo mọi hình nền.</string>
 </resources>

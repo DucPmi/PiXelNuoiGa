@@ -1,6 +1,4 @@
-# Pixel Pet Farm v3 — Nuôi Thú Tamagotchi × Nông Trại & Lò Bánh
+# Lịch Kính — ColorOS 17 Living Flow + Thẻ Màn Hình Khóa
 
-Kết hợp nuôi thú ảo **Tamagotchi** (20 loài × 5 cấp tiến hóa theo thời gian thực, Step Rolling chọn trứng, nhạc 8-bit, Widget 4×3 tương tác trực tiếp) với vòng lặp nông trại **Stardew Valley**:
-- **Tab 🐾 Thú Nuôi:** Chăm sóc bé (Ăn bánh, Dọn phân theo đồng hồ tiêu hóa, Đi ngủ hồi năng lượng, Mini-game Đoán hướng).
-- **Tab 🌱 Nông Trại:** 6 ô đất trồng 6 loại cây (Lúa Mì, Cà Rốt, Ngô, Dâu Tây, Việt Quất, Bí Ngô); tưới nước tăng tốc 30%, tăng Farming Level mở tỷ lệ Sao Vàng x2.
-- **Tab 🍰 Lò Bánh:** Nướng 6 món (Bánh Mì, Bắp Rang Bơ, Súp Cà Rốt, Bánh Kem Dâu, Bánh Bí Ngô, Tart Hoàng Gia) để cho thú ăn hồi nhiều chỉ số hoặc bán lấy Vàng.
+- **Thẻ Màn hình khóa (Lock Screen Live Card):** Bật trực tiếp trong app để hiện Dương lịch, Âm lịch Việt Nam và sự kiện sắp tới ngay trên màn hình khóa ColorOS 17 (không bị launcher chặn).
+- **Widget Studio:** 5 chất liệu kính (*Tự khớp nền*, *Đen trong suốt*, *Kính mờ sáng*, *Khói mờ dịu*, *Siêu trong suốt*), chỉnh độ đậm 0%–90%, màu chữ và hiệu ứng Luminous Glow.

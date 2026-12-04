@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PixelPetFarm"
+rootProject.name = "LiquidGlassVNCalendar"
 include(":app")

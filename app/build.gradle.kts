@@ -5,15 +5,15 @@ plugins {
 }
 
 android {
-    namespace = "com.pixelpet.tamagotchi"
+    namespace = "com.liquidglass.vncalendar"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.pixelpet.tamagotchi"
+        applicationId = "com.liquidglass.vncalendar"
         minSdk = 31
         targetSdk = 36
-        versionCode = 3
-        versionName = "3.0.0"
+        versionCode = 6
+        versionName = "1.5.0"
 
         vectorDrawables {
             useSupportLibrary = true
